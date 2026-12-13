@@ -9,7 +9,7 @@
 
 I’m **Marcus Boni**, a **Forward Deployed Engineer** based in Espírito Santo, Brazil. I work directly with clients from discovery to production deployment — turning real operational needs into **full-stack software, native tools, and applied AI** built for real-world environments, while sharing engineering notes on [my blog](https://marcusboni.com.br/r/github).
 
-[Portfolio ↗](https://marcusboni.com.br/?utm_source=github&utm_medium=readme&utm_campaign=profile) · [Blog ↗](https://marcusboni.com.br/r/github) · [LinkedIn ↗](https://www.linkedin.com/in/marcus-boni-729a52243/) · [Email ↗](mailto:mgalvaoboni@gmail.com)
+[Portfolio ↗](https://marcusboni.com.br/r/github) · [Blog ↗](https://marcusboni.com.br/r/github) · [LinkedIn ↗](https://www.linkedin.com/in/marcus-boni-729a52243/) · [Email ↗](mailto:mgalvaoboni@gmail.com)
 
 ---
 
